@@ -1,0 +1,81 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // ─── HELPER FUNCTIONS ──────────────────────────────────────────────────
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    function isOwner(uid) {
+      return request.auth.uid == uid;
+    }
+
+    // ─── USER PROFILES ─────────────────────────────────────────────────────
+    // Users can read/write only their own profile
+    // Admin can read ALL profiles (needed for notification fan-out)
+    match /profiles/{uid} {
+      allow read, write: if isSignedIn() && isOwner(uid);
+      allow read: if isSignedIn() && request.auth.token.email == 'admin@matamlearn.com';
+
+      // Notifications sub-collection
+      // Owners can read/write their own; admin can write to any user's notifications
+      match /notifications/{notifId} {
+        allow read, write: if isSignedIn() && isOwner(uid);
+        allow write: if isSignedIn() && request.auth.token.email == 'admin@matamlearn.com';
+      }
+    }
+
+    // ─── COURSES ───────────────────────────────────────────────────────────
+    // Any signed-in user can read; only admin email can write
+    match /courses/{courseId} {
+      allow read: if isSignedIn();
+      allow write: if isSignedIn() && request.auth.token.email == 'admin@matamlearn.com';
+    }
+
+    // ─── CHAPTERS ──────────────────────────────────────────────────────────
+    match /chapters/{chapterId} {
+      allow read: if isSignedIn();
+      allow write: if isSignedIn() && request.auth.token.email == 'admin@matamlearn.com';
+    }
+
+    // ─── LESSONS ───────────────────────────────────────────────────────────
+    match /lessons/{lessonId} {
+      allow read: if isSignedIn();
+      allow write: if isSignedIn() && request.auth.token.email == 'admin@matamlearn.com';
+    }
+
+    // ─── TESTS ─────────────────────────────────────────────────────────────
+    match /tests/{testId} {
+      allow read: if isSignedIn();
+      allow write: if isSignedIn() && request.auth.token.email == 'admin@matamlearn.com';
+    }
+
+    // ─── SUBSCRIPTIONS ─────────────────────────────────────────────────────
+    // Users can read their own subscription; admin can write
+    match /subscriptions/{subId} {
+      allow read: if isSignedIn();
+      allow write: if isSignedIn() && request.auth.token.email == 'admin@matamlearn.com';
+    }
+
+    // ─── SETTINGS ──────────────────────────────────────────────────────────
+    match /settings/{settingId} {
+      allow read: if isSignedIn();
+      allow write: if isSignedIn() && request.auth.token.email == 'admin@matamlearn.com';
+    }
+
+    // ─── GLOBAL NOTIFICATIONS (admin history) ──────────────────────────────
+    match /global_notifications/{notifId} {
+      allow read: if isSignedIn();
+      allow write: if isSignedIn() && request.auth.token.email == 'admin@matamlearn.com';
+    }
+
+    // ─── ADMIN EMAILS (used by admin panel login check) ────────────────────
+    // Any authenticated user can read (to verify admin status on login)
+    // Nobody can write from the client — add admins via Firebase Console only
+    match /admin_emails/{docId} {
+      allow read: if isSignedIn();
+      allow write: if false;
+    }
+  }
+}

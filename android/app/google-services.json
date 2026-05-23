@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "657450837125",
+    "project_id": "matam-app",
+    "storage_bucket": "matam-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:657450837125:android:2350645d9a7009bb1875ec",
+        "android_client_info": {
+          "package_name": "app.matam.learn"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDEXZ0yytg1U6D23Ag42Mw5v2jPJc81dF8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Matam - Mathematics Chapters</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700&amp;family=Source+Serif+4:ital,opsz,wght@0,8..60,600;0,8..60,700;1,8..60,600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "surface-bright": "#fff8f6",
+            "surface-container": "#f7ece8",
+            "primary-fixed": "#ffdbca",
+            "surface-variant": "#ebe0dc",
+            "background": "#fff8f6",
+            "on-secondary-container": "#676160",
+            "on-primary-fixed": "#331200",
+            "inverse-on-surface": "#faeeea",
+            "surface-container-highest": "#ebe0dc",
+            "on-error-container": "#93000a",
+            "inverse-primary": "#ffb68e",
+            "on-primary-container": "#fffbff",
+            "on-secondary": "#ffffff",
+            "secondary-container": "#e6dedc",
+            "on-background": "#201a18",
+            "surface": "#fff8f6",
+            "outline-variant": "#dbc1b5",
+            "on-error": "#ffffff",
+            "outline": "#887368",
+            "secondary-fixed": "#e9e1df",
+            "tertiary-fixed": "#e6e2db",
+            "error": "#ba1a1a",
+            "on-primary-fixed-variant": "#763300",
+            "surface-container-high": "#f1e6e2",
+            "surface-container-low": "#fdf1ed",
+            "on-tertiary-container": "#fffbff",
+            "tertiary": "#5d5c57",
+            "on-secondary-fixed": "#1e1b1a",
+            "primary-fixed-dim": "#ffb68e",
+            "on-primary": "#ffffff",
+            "inverse-surface": "#352f2d",
+            "tertiary-fixed-dim": "#c9c6c0",
+            "primary": "#964408",
+            "error-container": "#ffdad6",
+            "secondary-fixed-dim": "#ccc5c3",
+            "on-tertiary-fixed": "#1c1c18",
+            "surface-container-lowest": "#ffffff",
+            "on-tertiary": "#ffffff",
+            "primary-container": "#b55c22",
+            "on-secondary-fixed-variant": "#4a4645",
+            "secondary": "#625d5c",
+            "surface-tint": "#99470b",
+            "surface-dim": "#e3d8d4",
+            "tertiary-container": "#76746f",
+            "on-tertiary-fixed-variant": "#484742",
+            "on-surface": "#201a18",
+            "on-surface-variant": "#554339"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "sm": "8px",
+            "xl": "32px",
+            "xs": "4px",
+            "lg": "24px",
+            "gutter": "16px",
+            "margin-desktop": "64px",
+            "margin-mobile": "20px",
+            "unit": "4px",
+            "md": "16px"
+          },
+          "fontFamily": {
+            "body-lg": ["Manrope"],
+            "headline-sm": ["Source Serif 4"],
+            "label-caps": ["Manrope"],
+            "display-lg": ["Source Serif 4"],
+            "headline-md": ["Source Serif 4"],
+            "display-lg-mobile": ["Source Serif 4"],
+            "body-md": ["Manrope"]
+          },
+          "fontSize": {
+            "body-lg": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+            "headline-sm": ["20px", {"lineHeight": "28px", "fontWeight": "600"}],
+            "label-caps": ["12px", {"lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "700"}],
+            "display-lg": ["32px", {"lineHeight": "40px", "fontWeight": "700"}],
+            "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+            "display-lg-mobile": ["28px", {"lineHeight": "36px", "fontWeight": "700"}],
+            "body-md": ["14px", {"lineHeight": "20px", "fontWeight": "400"}]
+          }
+        },
+      },
+    }
+  </script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+    }
+    .scrollbar-hide::-webkit-scrollbar { display: none; }
+    .scrollbar-hide { -ms-overflow-style: none; scrollbar-width: none; }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-surface font-body-lg min-h-screen pb-32">
+<!-- TopAppBar -->
+<header class="bg-surface-bright docked full-width top-0 z-40 shadow-sm flex justify-between items-center px-margin-mobile py-sm w-full fixed">
+<div class="flex items-center gap-md">
+<button class="active:scale-95 transition-transform hover:bg-surface-container-high p-sm rounded-full">
+<span class="material-symbols-outlined text-primary" data-icon="arrow_back">arrow_back</span>
+</button>
+<h1 class="text-headline-md font-headline-md text-primary">Mathematics Chapters</h1>
+</div>
+<div class="flex items-center gap-md">
+<button class="active:scale-95 transition-transform hover:bg-surface-container-high p-sm rounded-full">
+<span class="material-symbols-outlined text-on-surface-variant" data-icon="notifications">notifications</span>
+</button>
+<div class="w-10 h-10 rounded-full overflow-hidden border-2 border-primary-fixed">
+<img alt="User Profile" class="w-full h-full object-cover" data-alt="A detailed digital 3D avatar of a friendly student character reading a leather-bound book. The character has soft lighting and a scholarly, encouraging expression. The art style is polished and modern, consistent with a premium educational platform using a terracotta and cream color palette." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB9YNtuk4vMj-MKvond0A0mibaxwEdTkiqQpJw373z1xW9sOHZtzUVRsIBWUX8oBGV0VqCmoNWyNaKdp72nEBVASGt0l-qy0aIVA5pgTJzntD0s8eSvyVCZ61g2DBo0gaeDDpdOLST1wydIheet7RYikHty-7dgBtLLCPiTrYALY9mEl_Ilo-cVMEcEMVzaTBcHBFfIbvZ02LSNiPOBIRA2YeFhhmFQ6AIBm9WEi4rw3KLJ3aemCi6r0Bbz7Ap9XXXj6yjDhs4jvQI"/>
+</div>
+</div>
+</header>
+<!-- Main Content Canvas -->
+<main class="pt-24 px-margin-mobile max-w-screen-md mx-auto">
+<!-- Hero Progress Card -->
+<section class="mb-xl">
+<div class="bg-primary-container p-lg rounded-xl flex items-center justify-between shadow-lg relative overflow-hidden">
+<div class="z-10 w-2/3">
+<p class="font-label-caps text-label-caps text-on-primary-container opacity-80 mb-xs">CURRENT PROGRESS</p>
+<h2 class="font-display-lg-mobile text-display-lg-mobile text-on-primary-container mb-md">12/15 Lessons</h2>
+<div class="w-full h-3 bg-white/20 rounded-full overflow-hidden">
+<div class="h-full bg-surface-bright rounded-full" style="width: 80%;"></div>
+</div>
+</div>
+<div class="w-24 h-24 relative z-10">
+<img alt="Progress Icon" class="w-full h-full object-contain rounded-lg shadow-sm" data-alt="A premium 3D rendered educational icon featuring a classic wooden abacus and an old-fashioned calculator resting on a mahogany desk. The lighting is warm and dramatic, resembling a quiet library sanctuary. The aesthetic is tactile and scholarly, with deep earth tones and soft shadows." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDuEat5x4waCTLkDrM3l_MRVytrUF6EoHkm26SRxiyY9KFOAxabR59IZfS8YVVmlbhczK202YFO4cJpvxMa0VipIB_9OMxeMDGPejK94fhixxXCaPyaFwXBpSVo83VthzxCw5gdf3YiWlM3By8hYFhLYqnTSWnisOd-hx5jK3cXuFgAMJF7xyyxT7z9bT1m0o3yBFWugYaXnxvfOkYgYhJ-0X3rLNJFxp9raEUZLwDNXB3SgA-Vh48S_DOuJszDZ5oCn6_YlAVW8Zw"/>
+</div>
+<!-- Decorative subtle gradient backdrop -->
+<div class="absolute inset-0 bg-gradient-to-br from-primary/20 to-transparent pointer-events-none"></div>
+</div>
+</section>
+<!-- Section Header -->
+<section class="mb-lg">
+<h3 class="font-headline-md text-headline-md text-on-surface">Chapters</h3>
+</section>
+<!-- Chapters List (Bento-lite Layout) -->
+<section class="flex flex-col gap-md">
+<!-- Chapter 01: Completed -->
+<div class="bg-surface-container-lowest p-lg rounded-xl shadow-[0_4px_20px_rgba(32,26,24,0.05)] border border-transparent hover:border-outline-variant transition-all group">
+<div class="flex gap-md">
+<div class="w-12 h-12 bg-surface-container flex items-center justify-center rounded-lg font-headline-sm text-headline-sm text-on-surface-variant shrink-0">01</div>
+<div class="flex-grow">
+<h4 class="font-headline-sm text-headline-sm text-on-surface mb-xs">Algebra Basics</h4>
+<p class="font-body-md text-body-md text-on-surface-variant mb-md leading-relaxed">Introduction to variables, equations, and basic operations.</p>
+<div class="flex items-center justify-between">
+<span class="flex items-center gap-xs font-label-caps text-label-caps text-primary">
+<span class="material-symbols-outlined text-sm" data-icon="check_circle" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+                COMPLETED
+              </span>
+<button class="bg-on-background text-surface-bright px-lg py-sm rounded-lg font-label-caps text-label-caps active:scale-95 transition-transform">Review</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Chapter 02: Active -->
+<div class="bg-surface-container-lowest p-lg rounded-xl shadow-[0_4px_20px_rgba(150,68,8,0.1)] border-2 border-primary transition-all">
+<div class="flex gap-md">
+<div class="w-12 h-12 bg-primary-fixed flex items-center justify-center rounded-lg font-headline-sm text-headline-sm text-on-primary-fixed shrink-0">02</div>
+<div class="flex-grow">
+<div class="flex justify-between items-start mb-xs">
+<h4 class="font-headline-sm text-headline-sm text-on-surface">Geometry Fundamentals</h4>
+<span class="bg-primary-container text-on-primary-container px-sm py-1 rounded-full font-label-caps text-[10px]">ACTIVE</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant mb-md leading-relaxed">Understanding shapes, angles, and basic theorems.</p>
+<div class="flex items-center justify-between">
+<span class="font-body-md text-body-md text-on-surface-variant">4/5 Lessons</span>
+<button class="bg-primary text-on-primary px-lg py-sm rounded-lg font-label-caps text-label-caps shadow-md active:scale-95 transition-transform">Continue</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Chapter 03: Locked -->
+<div class="bg-surface-container-low opacity-75 p-lg rounded-xl border border-outline-variant/30">
+<div class="flex gap-md">
+<div class="w-12 h-12 bg-surface-variant/50 flex items-center justify-center rounded-lg font-headline-sm text-headline-sm text-outline shrink-0">03</div>
+<div class="flex-grow">
+<div class="flex items-center gap-sm mb-xs">
+<h4 class="font-headline-sm text-headline-sm text-outline">Trigonometry Intro</h4>
+<span class="material-symbols-outlined text-outline text-md" data-icon="lock">lock</span>
+</div>
+<p class="font-body-md text-body-md text-outline mb-md leading-relaxed">Explore sines, cosines, and right-angled triangles.</p>
+<div class="flex items-center justify-between">
+<span class="font-body-md text-body-md text-outline">Locked</span>
+<button class="bg-secondary-container text-on-secondary-container cursor-not-allowed px-lg py-sm rounded-lg font-label-caps text-label-caps">Start</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Chapter 04: Locked -->
+<div class="bg-surface-container-low opacity-75 p-lg rounded-xl border border-outline-variant/30 mb-8">
+<div class="flex gap-md">
+<div class="w-12 h-12 bg-surface-variant/50 flex items-center justify-center rounded-lg font-headline-sm text-headline-sm text-outline shrink-0">04</div>
+<div class="flex-grow">
+<div class="flex items-center gap-sm mb-xs">
+<h4 class="font-headline-sm text-headline-sm text-outline">Data Analysis</h4>
+<span class="material-symbols-outlined text-outline text-md" data-icon="lock">lock</span>
+</div>
+<p class="font-body-md text-body-md text-outline mb-md leading-relaxed">Interpreting graphs, charts, and basic statistics.</p>
+<div class="flex items-center justify-between">
+<span class="font-body-md text-body-md text-outline">Locked</span>
+<button class="bg-secondary-container text-on-secondary-container cursor-not-allowed px-lg py-sm rounded-lg font-label-caps text-label-caps">Start</button>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full flex justify-around items-center px-gutter pb-sm pt-xs bg-surface-container-lowest shadow-[0_-4px_20px_rgba(0,0,0,0.05)] rounded-t-xl z-50 border-t border-outline-variant/20">
+<!-- Home -->
+<a class="flex flex-col items-center justify-center text-on-surface-variant px-lg py-xs hover:text-primary transition-all active:scale-90" href="#">
+<span class="material-symbols-outlined mb-1" data-icon="home">home</span>
+<span class="font-label-caps text-label-caps">Home</span>
+</a>
+<!-- Learn (Active) -->
+<a class="flex flex-col items-center justify-center bg-primary-container text-on-primary-container rounded-full px-lg py-xs shadow-sm active:scale-90 transition-all" href="#">
+<span class="material-symbols-outlined mb-1" data-icon="menu_book" style="font-variation-settings: 'FILL' 1;">menu_book</span>
+<span class="font-label-caps text-label-caps">Learn</span>
+</a>
+<!-- Tests -->
+<a class="flex flex-col items-center justify-center text-on-surface-variant px-lg py-xs hover:text-primary transition-all active:scale-90" href="#">
+<span class="material-symbols-outlined mb-1" data-icon="quiz">quiz</span>
+<span class="font-label-caps text-label-caps">Tests</span>
+</a>
+<!-- Profile -->
+<a class="flex flex-col items-center justify-center text-on-surface-variant px-lg py-xs hover:text-primary transition-all active:scale-90" href="#">
+<span class="material-symbols-outlined mb-1" data-icon="person">person</span>
+<span class="font-label-caps text-label-caps">Profile</span>
+</a>
+</nav>
+</body></html>
